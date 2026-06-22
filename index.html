@@ -1,0 +1,1474 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moubarak Tchédré — Ingénieur Informatique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- Lucide icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+
+    <!-- ADMIN BAR -->
+    <div id="admin-bar">
+      <span>Admin</span>
+      <button onclick="openLogin()">
+        <span data-lucide="settings" style="width: 13px; height: 13px"></span>
+        Gérer
+      </button>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="#" id="nav-logo-link">
+        <div class="nav-logo-avatar" id="nav-logo-avatar">
+          <!-- photo or initials -->
+        </div>
+        <span id="nav-logo-text">MT.dev</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#experience">Expérience</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a
+            id="nav-cv-btn"
+            href="CV_Moubarak_Tchedre_v3.docx"
+            download
+            class="btn nav-cta"
+            style="padding: 7px 16px"
+          >
+            <span
+              data-lucide="download"
+              style="width: 13px; height: 13px"
+            ></span>
+            Mon CV
+          </a>
+        </li>
+      </ul>
+      <button id="menu-btn" onclick="toggleMenu()" aria-label="Menu">
+        <span data-lucide="menu" style="width: 22px; height: 22px"></span>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu">
+      <a href="#about" onclick="closeMenu()">À propos</a>
+      <a href="#skills" onclick="closeMenu()">Compétences</a>
+      <a href="#experience" onclick="closeMenu()">Expérience</a>
+      <a href="#projects" onclick="closeMenu()">Projets</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+      <a href="CV_Moubarak_Tchedre_v3.docx" download>Télécharger le CV</a>
+    </div>
+
+    <main id="main">
+      <!-- ── HERO ──────────────────────────────────────────────── -->
+      <section id="hero">
+        <div class="hero-left">
+          <p class="hero-eyebrow">
+            <span>~/</span>moubarak-tchédré<span> $ </span>whoami
+          </p>
+          <h1 class="hero-name">
+            <em id="h-name">Moubarak<br />Tchédré</em>
+          </h1>
+          <p class="hero-subtitle" id="h-title">
+            Ingénieur Informatique · Dev Mobile & Web
+          </p>
+          <p class="hero-bio" id="h-bio">
+            Étudiant en Licence 3 à Sup' Management, Bamako. Je construis des
+            applications mobiles et web qui résolvent de vrais problèmes —
+            actuellement en recherche de stage de fin d'études.
+          </p>
+          <div class="hero-cta">
+            <a
+              id="hero-cv-btn"
+              href="CV_Moubarak_Tchedre_v3.docx"
+              download
+              class="btn btn-p"
+            >
+              <span
+                data-lucide="download"
+                style="width: 15px; height: 15px"
+              ></span>
+              Télécharger mon CV
+            </a>
+            <a href="#projects" class="btn btn-o">
+              Voir mes projets
+              <span
+                data-lucide="arrow-right"
+                style="width: 15px; height: 15px"
+              ></span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-photo-wrap" id="hero-photo-wrap">
+            <!-- photo or placeholder -->
+          </div>
+          <div class="hero-socials" id="hero-socials">
+            <!-- rendered by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ── À PROPOS ───────────────────────────────────────────── -->
+      <div class="section-full">
+        <div class="section" id="about">
+          <p class="s-label">à propos</p>
+          <h2 class="sh">À Propos</h2>
+          <div class="about-grid">
+            <div class="about-text" id="about-body">
+              <p>
+                Basé à <strong>Bamako, Mali</strong>, je suis passionné par la
+                création d'outils numériques utiles. Mon projet phare —
+                <strong>Flash Motor</strong> — est une application moto-taxi et
+                livraison construite avec React Native, Expo et Node.js.
+              </p>
+              <p>
+                En parallèle de mes études, j'ai acquis de l'expérience en
+                maintenance informatique, développement web et vente de matériel
+                — une vision à 360° du cycle de vie d'un projet tech.
+              </p>
+              <p>
+                Je cherche un stage où je peux
+                <strong>contribuer concrètement</strong>, apprendre vite et
+                travailler dans un environnement stimulant.
+              </p>
+            </div>
+            <div class="stats-grid" id="stats-grid">
+              <div class="stat-card">
+                <div class="stat-n">3+</div>
+                <div class="stat-l">Ans d'expérience</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-n">5+</div>
+                <div class="stat-l">Projets réalisés</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-n">3</div>
+                <div class="stat-l">Langues parlées</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-n">L3</div>
+                <div class="stat-l">Niveau d'études</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── COMPÉTENCES ────────────────────────────────────────── -->
+      <div class="section" id="skills">
+        <p class="s-label">compétences</p>
+        <h2 class="sh">Compétences</h2>
+        <div class="skills-cats" id="skills-container"></div>
+      </div>
+
+      <!-- ── EXPÉRIENCE ─────────────────────────────────────────── -->
+      <div class="section-full">
+        <div class="section" id="experience">
+          <p class="s-label">expérience</p>
+          <h2 class="sh">Expérience</h2>
+          <div class="timeline" id="experience-list"></div>
+        </div>
+      </div>
+
+      <!-- ── PROJETS ────────────────────────────────────────────── -->
+      <div class="section" id="projects">
+        <p class="s-label">projets</p>
+        <h2 class="sh">Projets</h2>
+        <div class="proj-grid" id="projects-grid"></div>
+      </div>
+
+      <!-- ── LANGUES ────────────────────────────────────────────── -->
+      <div class="section-full">
+        <div class="section" id="languages">
+          <p class="s-label">langues</p>
+          <h2 class="sh">Langues</h2>
+          <div class="lang-grid" id="lang-grid"></div>
+        </div>
+      </div>
+
+      <!-- ── CONTACT ────────────────────────────────────────────── -->
+      <div id="contact">
+        <div class="section">
+          <p class="s-label">contact</p>
+          <h2 class="sh">Contactez-moi</h2>
+          <p class="contact-sub">
+            Disponible pour un stage dès maintenant. N'hésitez pas à me joindre.
+          </p>
+          <div class="contact-chips" id="contact-chips"></div>
+          <div style="display: flex; justify-content: center">
+            <div class="cv-card">
+              <h3>Mon CV complet</h3>
+              <p>Format Word, avec références. Mis à jour en juin 2026.</p>
+              <a
+                id="cv-dl-btn"
+                href="CV_Moubarak_Tchedre_v3.docx"
+                download
+                class="btn btn-p"
+                style="display: inline-flex"
+              >
+                <span
+                  data-lucide="file-down"
+                  style="width: 15px; height: 15px"
+                ></span>
+                Télécharger
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        © Tous droits réservés <span>Moubarak Tchédré</span> · Bamako, Mali ·
+        2026
+      </p>
+    </footer>
+
+    <!-- ── TOAST ── -->
+    <div id="toast">
+      <span data-lucide="check-circle" style="width: 15px; height: 15px"></span
+      ><span id="toast-msg"></span>
+    </div>
+
+    <!-- ── LOGIN MODAL ── -->
+    <div id="login-modal">
+      <div class="modal-card">
+        <div class="modal-icon">
+          <span
+            data-lucide="lock"
+            style="width: 24px; height: 24px; color: var(--teal)"
+          ></span>
+        </div>
+        <h2>Espace Admin</h2>
+        <p>Accès réservé à la gestion du portfolio</p>
+        <div class="fg">
+          <label>Mot de passe</label>
+          <input
+            class="inp"
+            type="password"
+            id="adm-pw"
+            placeholder="••••••••"
+            onkeydown="if (event.key === 'Enter') doLogin();"
+          />
+        </div>
+        <button
+          class="btn btn-p"
+          style="width: 100%; justify-content: center"
+          onclick="doLogin()"
+        >
+          <span data-lucide="log-in" style="width: 15px; height: 15px"></span>
+          Connexion
+        </button>
+        <p class="login-err" id="login-err">Mot de passe incorrect.</p>
+        <button
+          onclick="closeLogin()"
+          style="
+            background: none;
+            border: none;
+            color: var(--muted);
+            cursor: pointer;
+            margin-top: 14px;
+            font-size: 0.8rem;
+          "
+        >
+          Annuler
+        </button>
+      </div>
+    </div>
+
+    <!-- ── ADMIN OVERLAY ── -->
+    <div id="admin-overlay">
+      <div class="adm-wrap">
+        <div class="adm-head">
+          <h1 class="adm-title">
+            <span
+              data-lucide="settings"
+              style="
+                width: 22px;
+                height: 22px;
+                color: var(--teal);
+                vertical-align: middle;
+              "
+            ></span>
+            <span>Admin</span> — Portfolio
+          </h1>
+          <button class="adm-close" onclick="closeAdmin()">
+            <span data-lucide="x" style="width: 14px; height: 14px"></span>
+            Fermer
+          </button>
+        </div>
+
+        <div class="adm-tabs">
+          <button class="adm-tab active" onclick="switchTab('t-profile', this)">
+            <span data-lucide="user" style="width: 14px; height: 14px"></span>
+            Profil
+          </button>
+          <button class="adm-tab" onclick="switchTab('t-media', this)">
+            <span data-lucide="image" style="width: 14px; height: 14px"></span>
+            Photo / Logo
+          </button>
+          <button class="adm-tab" onclick="switchTab('t-skills', this)">
+            <span data-lucide="cpu" style="width: 14px; height: 14px"></span>
+            Compétences
+          </button>
+          <button class="adm-tab" onclick="switchTab('t-projects', this)">
+            <span
+              data-lucide="folder-open"
+              style="width: 14px; height: 14px"
+            ></span>
+            Projets
+          </button>
+          <button class="adm-tab" onclick="switchTab('t-exp', this)">
+            <span
+              data-lucide="briefcase"
+              style="width: 14px; height: 14px"
+            ></span>
+            Expérience
+          </button>
+          <button class="adm-tab" onclick="switchTab('t-cv', this)">
+            <span
+              data-lucide="file-text"
+              style="width: 14px; height: 14px"
+            ></span>
+            CV
+          </button>
+        </div>
+
+        <!-- TAB PROFIL -->
+        <div class="adm-panel active" id="t-profile">
+          <div class="adm-card">
+            <h3>
+              <span data-lucide="user" style="width: 16px; height: 16px"></span>
+              Informations personnelles
+            </h3>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Nom complet</label><input type="text" id="p-name" />
+              </div>
+              <div class="fg-adm">
+                <label>Titre / Poste</label><input type="text" id="p-title" />
+              </div>
+            </div>
+            <div class="fg-adm" style="margin-bottom: 14px">
+              <label>Bio (hero)</label><textarea id="p-bio"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Email</label><input type="email" id="p-email" />
+              </div>
+              <div class="fg-adm">
+                <label>Téléphone</label><input type="text" id="p-phone" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>LinkedIn URL</label
+                ><input
+                  type="url"
+                  id="p-linkedin"
+                  placeholder="https://linkedin.com/in/moubarak-tchédré"
+                />
+              </div>
+              <div class="fg-adm">
+                <label>GitHub URL</label
+                ><input
+                  type="url"
+                  id="p-github"
+                  placeholder="https://github.com/TCHEDRE-MOUBARAK"
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Localisation</label><input type="text" id="p-location" />
+              </div>
+              <div class="fg-adm">
+                <label>URL Portfolio (optionnel)</label
+                ><input type="url" id="p-portfolio" />
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-p" onclick="saveProfile()">
+                <span
+                  data-lucide="save"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Enregistrer
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PHOTO / LOGO -->
+        <div class="adm-panel" id="t-media">
+          <div class="adm-card">
+            <h3>
+              <span
+                data-lucide="user-circle"
+                style="width: 16px; height: 16px"
+              ></span>
+              Photo de profil
+            </h3>
+            <p
+              style="
+                color: var(--muted);
+                font-size: 0.83rem;
+                margin-bottom: 16px;
+              "
+            >
+              Cette photo apparaît dans le hero et dans la nav. Format JPG/PNG
+              recommandé, carré.
+            </p>
+            <div class="photo-upload-zone" id="photo-zone">
+              <input
+                type="file"
+                accept="image/*"
+                onchange="handlePhoto(event)"
+                id="photo-input"
+              />
+              <div class="photo-preview" id="photo-preview-wrap">
+                <img
+                  id="photo-preview-img"
+                  src=""
+                  alt=""
+                  style="display: none"
+                />
+                <span
+                  id="photo-preview-icon"
+                  data-lucide="user"
+                  style="width: 36px; height: 36px; color: var(--muted)"
+                ></span>
+              </div>
+              <p class="upload-lbl">
+                <span>Cliquez ou glissez</span> une photo ici
+              </p>
+              <p
+                style="color: var(--muted); font-size: 0.72rem; margin-top: 6px"
+              >
+                JPG, PNG, WEBP — max 2 MB
+              </p>
+            </div>
+            <div class="form-actions">
+              <button class="btn-sm bs-d" onclick="removePhoto()">
+                <span
+                  data-lucide="trash-2"
+                  style="width: 12px; height: 12px"
+                ></span>
+                Supprimer la photo
+              </button>
+              <button class="btn btn-p" onclick="savePhoto()">
+                <span
+                  data-lucide="save"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Enregistrer
+              </button>
+            </div>
+          </div>
+          <div class="adm-card">
+            <h3>
+              <span
+                data-lucide="image"
+                style="width: 16px; height: 16px"
+              ></span>
+              Logo de la nav (MT.dev)
+            </h3>
+            <p
+              style="
+                color: var(--muted);
+                font-size: 0.83rem;
+                margin-bottom: 16px;
+              "
+            >
+              Logo affiché à côté de "MT.dev" dans la barre de navigation.
+              Format carré ou rond recommandé.
+            </p>
+            <div class="photo-upload-zone" id="logo-zone">
+              <input
+                type="file"
+                accept="image/*"
+                onchange="handleLogo(event)"
+                id="logo-input"
+              />
+              <div class="logo-preview" id="logo-preview-wrap">
+                <img
+                  id="logo-preview-img"
+                  src=""
+                  alt=""
+                  style="display: none"
+                />
+                <span
+                  id="logo-preview-icon"
+                  data-lucide="image"
+                  style="width: 20px; height: 20px; color: var(--muted)"
+                ></span>
+              </div>
+              <p class="upload-lbl">
+                <span>Cliquez</span> pour importer un logo
+              </p>
+            </div>
+            <div class="form-row" style="margin-top: 14px">
+              <div class="fg-adm">
+                <label>Texte nav (ex: MT.dev)</label
+                ><input type="text" id="logo-text" placeholder="MT.dev" />
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn-sm bs-d" onclick="removeLogo()">
+                <span
+                  data-lucide="trash-2"
+                  style="width: 12px; height: 12px"
+                ></span>
+                Supprimer
+              </button>
+              <button class="btn btn-p" onclick="saveLogo()">
+                <span
+                  data-lucide="save"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Enregistrer
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB COMPÉTENCES -->
+        <div class="adm-panel" id="t-skills">
+          <div class="adm-card">
+            <h3>
+              <span data-lucide="cpu" style="width: 16px; height: 16px"></span>
+              Gérer les compétences
+            </h3>
+            <div class="skill-admin-list" id="adm-skill-list"></div>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Nom</label
+                ><input
+                  type="text"
+                  id="ns-name"
+                  placeholder="ex: Docker"
+                  onkeydown="if (event.key === 'Enter') addSkill();"
+                />
+              </div>
+              <div class="fg-adm">
+                <label>Catégorie</label>
+                <select id="ns-cat">
+                  <option>Mobile & Frontend</option>
+                  <option>Backend & Base de données</option>
+                  <option>Outils & DevOps</option>
+                  <option>Autres</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-p" onclick="addSkill()">
+                <span
+                  data-lucide="plus"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PROJETS -->
+        <div class="adm-panel" id="t-projects">
+          <div class="adm-card">
+            <h3>
+              <span
+                data-lucide="folder-open"
+                style="width: 16px; height: 16px"
+              ></span>
+              Projets existants
+            </h3>
+            <div id="adm-proj-list"></div>
+          </div>
+          <div class="adm-card" id="proj-form-card">
+            <h3 id="proj-form-title">
+              <span
+                data-lucide="plus-circle"
+                style="width: 16px; height: 16px"
+              ></span>
+              Ajouter un projet
+            </h3>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Titre</label><input type="text" id="pj-title" />
+              </div>
+              <div class="fg-adm">
+                <label>Type d'icône</label>
+                <select id="pj-icon-type">
+                  <option value="smartphone">smartphone (mobile)</option>
+                  <option value="globe">globe (web)</option>
+                  <option value="terminal">terminal (CLI)</option>
+                  <option value="database">database</option>
+                  <option value="code-2">code-2</option>
+                  <option value="truck">truck (livraison)</option>
+                  <option value="layout-dashboard">layout-dashboard</option>
+                  <option value="zap">zap</option>
+                </select>
+              </div>
+            </div>
+            <div class="fg-adm" style="margin-bottom: 14px">
+              <label>Description</label><textarea id="pj-desc"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>GitHub URL</label><input type="url" id="pj-github" />
+              </div>
+              <div class="fg-adm">
+                <label>URL live (optionnel)</label
+                ><input type="url" id="pj-live" />
+              </div>
+            </div>
+            <div class="fg-adm" style="margin-bottom: 14px">
+              <label>Stack (séparée par des virgules)</label
+              ><input
+                type="text"
+                id="pj-stack"
+                placeholder="React Native, TypeScript, Node.js"
+              />
+            </div>
+            <div class="form-actions">
+              <button class="btn-sm bs-e" onclick="cancelProjEdit()">
+                Annuler
+              </button>
+              <button class="btn btn-p" onclick="saveProject()">
+                <span
+                  data-lucide="save"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Enregistrer
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB EXPÉRIENCE -->
+        <div class="adm-panel" id="t-exp">
+          <div class="adm-card">
+            <h3>
+              <span
+                data-lucide="briefcase"
+                style="width: 16px; height: 16px"
+              ></span>
+              Expériences
+            </h3>
+            <div id="adm-exp-list"></div>
+          </div>
+          <div class="adm-card">
+            <h3 id="exp-form-title">
+              <span
+                data-lucide="plus-circle"
+                style="width: 16px; height: 16px"
+              ></span>
+              Ajouter une expérience
+            </h3>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Poste</label><input type="text" id="ex-title" />
+              </div>
+              <div class="fg-adm">
+                <label>Entreprise</label><input type="text" id="ex-company" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg-adm">
+                <label>Période</label
+                ><input
+                  type="text"
+                  id="ex-period"
+                  placeholder="Nov. 2025 — Actuel"
+                />
+              </div>
+              <div class="fg-adm">
+                <label>Type</label>
+                <select id="ex-type">
+                  <option>Freelance</option>
+                  <option>CDI</option>
+                  <option>Stage</option>
+                  <option>CDD</option>
+                </select>
+              </div>
+            </div>
+            <div class="fg-adm" style="margin-bottom: 14px">
+              <label>Tags (séparés par des virgules)</label
+              ><input type="text" id="ex-tags" placeholder="React, Node.js" />
+            </div>
+            <div class="form-actions">
+              <button class="btn-sm bs-e" onclick="cancelExpEdit()">
+                Annuler
+              </button>
+              <button class="btn btn-p" onclick="saveExp()">
+                <span
+                  data-lucide="save"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Enregistrer
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB CV -->
+        <div class="adm-panel" id="t-cv">
+          <div class="adm-card">
+            <h3>
+              <span
+                data-lucide="file-text"
+                style="width: 16px; height: 16px"
+              ></span>
+              Fichier CV
+            </h3>
+            <p
+              style="
+                color: var(--muted);
+                font-size: 0.83rem;
+                margin-bottom: 18px;
+              "
+            >
+              Placez votre fichier CV dans le même dossier que
+              <code
+                style="
+                  color: var(--teal);
+                  background: var(--surface);
+                  padding: 1px 6px;
+                  border-radius: 4px;
+                "
+                >index.html</code
+              >, puis renseignez son nom ici.
+            </p>
+            <div class="fg-adm" style="margin-bottom: 14px">
+              <label>Nom du fichier CV (dans le même dossier)</label>
+              <input
+                type="text"
+                id="cv-filename-inp"
+                placeholder="CV_Moubarak_Tchedre_v3.docx"
+              />
+            </div>
+            <div class="fg-adm" style="margin-bottom: 14px">
+              <label>Ou URL directe (si hébergé ailleurs)</label>
+              <input type="url" id="cv-url-inp" placeholder="https://..." />
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-p" onclick="saveCVLink()">
+                <span
+                  data-lucide="save"
+                  style="width: 13px; height: 13px"
+                ></span>
+                Enregistrer
+              </button>
+            </div>
+          </div>
+          <div class="adm-card">
+            <h3>
+              <span data-lucide="info" style="width: 16px; height: 16px"></span>
+              Instructions de mise en ligne
+            </h3>
+            <p
+              style="color: var(--muted); font-size: 0.83rem; line-height: 1.8"
+            >
+              Pour héberger ce portfolio gratuitement :<br />
+              <strong style="color: var(--text)"
+                >Option A — Netlify (recommandé)</strong
+              ><br />
+              1. Créez un compte sur
+              <a
+                href="https://netlify.com"
+                target="_blank"
+                style="color: var(--teal)"
+                >netlify.com</a
+              ><br />
+              2. Glissez votre dossier (index.html + CV.docx) dans "Deploy
+              manually"<br />
+              3. Votre site est en ligne en 30 secondes avec une URL
+              gratuite.<br /><br />
+              <strong style="color: var(--text)">Option B — GitHub Pages</strong
+              ><br />
+              1. Créez un repo GitHub public nommé
+              <code style="color: var(--teal)">votre-username.github.io</code
+              ><br />
+              2. Uploadez index.html et le CV<br />
+              3. Activez GitHub Pages dans Settings → Pages<br /><br />
+              <strong style="color: var(--text)"
+                >Domaine personnalisé (optionnel)</strong
+              ><br />
+              Achetez un domaine sur Namecheap (~$10/an) et pointez-le vers
+              Netlify dans les DNS.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- /adm-wrap -->
+    </div>
+    <!-- /admin-overlay -->
+
+    <script>
+      // ─── DATA ───────────────────────────────────────────────────
+      const PASS = "MK42026!"; // mot de passe admin pour accéder à l'interface de gestion (changez-le avant de déployer)
+
+      const DEFAULT = {
+        profile: {
+          name: "Moubarak Tchédré",
+          title: "Ingénieur Informatique · Développeur Mobile & Web",
+          bio: "Étudiant en Licence 3 à Sup' Management, Bamako. Je construis des applications mobiles et web qui résolvent de vrais problèmes — actuellement en recherche de stage de fin d'études.",
+          email: "moubaraktchedre35@gmail.com",
+          phone: "+223 62 91 80 54 | 91 02 34 07",
+          linkedin: "https://linkedin.com/in/moubarak-tchédré",
+          github: "https://github.com/TCHEDRE-MOUBARAK",
+          portfolio: "#",
+          location: "Koulouba, Bamako, Mali",
+          cvFile: "CV_Moubarak_Tchedre_v3.docx",
+          photo: "./images/photo.jpeg",
+          logo: "./images/logo.png",
+          logoText: "MK.dev",
+        },
+        skills: [
+          { name: "React Native", cat: "Mobile & Frontend" },
+          { name: "TypeScript", cat: "Mobile & Frontend" },
+          { name: "Expo", cat: "Mobile & Frontend" },
+          { name: "React / Web", cat: "Mobile & Frontend" },
+          { name: "Node.js", cat: "Backend & Base de données" },
+          { name: "Express.js", cat: "Backend & Base de données" },
+          { name: "SQL / MySQL", cat: "Backend & Base de données" },
+          { name: "Python", cat: "Backend & Base de données" },
+          { name: "Laravel(Php)", cat: "Backend & Base de données" },
+          { name: "Git / GitHub", cat: "Outils & DevOps" },
+          { name: "Linux", cat: "Outils & DevOps" },
+          { name: "Socket.IO", cat: "Outils & DevOps" },
+          { name: "Pack Office", cat: "Autres" },
+          { name: "Montage vidéo", cat: "Autres" },
+          { name: "Maintenance IT", cat: "Autres" },
+        ],
+        projects: [
+          {
+            id: 1,
+            icon: "truck",
+            title: "Flash Motor",
+            desc: "Application moto-taxi et livraison pour Bamako. Architecture multi-rôles (client, chauffeur, admin), suivi GPS temps réel, tarification dynamique (500 FCFA/km).",
+            stack: [
+              "React Native",
+              "Expo",
+              "TypeScript",
+              "Zustand",
+              "Socket.IO",
+              "Node.js",
+            ],
+            github: "#",
+            live: "#",
+          },
+          {
+            id: 2,
+            icon: "globe",
+            title: "Abidi Imports",
+            desc: "Site e-commerce de matériel informatique. Maintenance du contenu, corrections front-end et optimisation des performances.",
+            stack: ["HTML", "CSS", "JavaScript"],
+            github: "#",
+            live: "#",
+          },
+          {
+            id: 3,
+            icon: "layout-dashboard",
+            title: "Portfolio Personnel",
+            desc: "Ce portfolio — conçu from scratch avec interface admin intégrée : gestion des compétences, projets, photo et CV sans outil externe.",
+            stack: ["HTML", "CSS", "JavaScript"],
+            github: "#",
+            live: "#",
+          },
+          {
+            id: 4,
+            icon: "shopping-bag",
+            title: "Online Shop - E-Commerce",
+            desc: "Une plateforme e-commerce complète développée from scratch avec Laravel, incluant un panneau d'administration pour la gestion dynamique des catégories, sous-catégories, marques et produits avec téléversement d'images via Dropzone.",
+            stack: ["Laravel", "Blade", "jQuery", "Bootstrap", "MySQL"],
+            github: "#",
+            live: "#",
+          },
+        ],
+        experience: [
+          {
+            id: 1,
+            title: "Mainteneur de Site Web",
+            company: "Abidi Diawara, Bamako",
+            period: "Mai 2026",
+            type: "Stage",
+            tags: ["HTML/CSS", "Pack Office", "Maintenance"],
+          },
+          {
+            id: 2,
+            title: "Technicien de Maintenance Informatique",
+            company: "Bi-TECH, Bamako",
+            period: "Nov. 2025 — Actuel",
+            type: "Freelance",
+            tags: ["Diagnostic", "Hardware", "Support IT"],
+          },
+          {
+            id: 3,
+            title: "Vendeur Matériel Informatique",
+            company: "Indépendant, Bamako",
+            period: "2024 — Actuel",
+            type: "Freelance",
+            tags: ["Conseil", "Vente", "Veille tech"],
+          },
+        ],
+      };
+
+      function load() {
+        try {
+          const s = localStorage.getItem("mt_portfolio");
+          return s ? JSON.parse(s) : DEFAULT;
+        } catch {
+          return DEFAULT;
+        }
+      }
+      function persist(d) {
+        localStorage.setItem("mt_portfolio", JSON.stringify(d));
+      }
+
+      let D = load();
+      let editProjId = null,
+        editExpId = null;
+      let tempPhoto = "",
+        tempLogo = "";
+
+      // ─── RENDER PUBLIC ───────────────────────────────────────────
+      function render() {
+        const p = D.profile;
+        // hero
+        document.getElementById("h-name").textContent = p.name;
+        document.getElementById("h-title").textContent = p.title;
+        document.getElementById("h-bio").textContent = p.bio;
+
+        // hero photo
+        const wrap = document.getElementById("hero-photo-wrap");
+        if (p.photo) {
+          wrap.innerHTML = `<img src="${p.photo}" alt="Photo de ${p.name}" style="width:100%;height:100%;object-fit:cover;border-radius:50%"/>`;
+        } else {
+          wrap.innerHTML = `<div class="hero-photo-placeholder"><span data-lucide="user" style="width:48px;height:48px;color:var(--teal)"></span><p>Ajouter une photo<br>via Admin</p></div>`;
+        }
+
+        // nav logo
+        const av = document.getElementById("nav-logo-avatar");
+        if (p.logo) {
+          av.innerHTML = `<img src="${p.logo}" alt="logo"/>`;
+        } else if (p.photo) {
+          av.innerHTML = `<img src="${p.photo}" alt="avatar"/>`;
+        } else {
+          av.innerHTML = `<span style="font-size:.85rem;font-weight:700">${p.name
+            .split(" ")
+            .map((w) => w[0])
+            .join("")
+            .slice(0, 2)}</span>`;
+        }
+        document.getElementById("nav-logo-text").textContent =
+          p.logoText || "MT.dev";
+
+        // cv links
+        const cvHref = p.cvFile || "CV_Moubarak_Tchedre_v3.docx";
+        ["hero-cv-btn", "nav-cv-btn", "cv-dl-btn"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = cvHref;
+        });
+
+        // hero socials
+        const socials = [];
+        if (p.linkedin)
+          socials.push({
+            icon: "user",
+            href: p.linkedin,
+            label: "LinkedIn",
+          });
+        if (p.github)
+          socials.push({ icon: "git-branch", href: p.github, label: "GitHub" });
+        if (p.email)
+          socials.push({
+            icon: "mail",
+            href: "mailto:" + p.email,
+            label: "Email",
+          });
+        document.getElementById("hero-socials").innerHTML = socials
+          .map(
+            (s) =>
+              `<a href="${s.href}" target="_blank" class="social-btn" aria-label="${s.label}" title="${s.label}"><span data-lucide="${s.icon}" style="width:18px;height:18px"></span></a>`,
+          )
+          .join("");
+        if (typeof lucide !== "undefined") {
+          lucide.createIcons();
+        }
+
+        // skills by category
+        const cats = [...new Set(D.skills.map((s) => s.cat))];
+        const iconMap = {
+          "React Native": "smartphone",
+          TypeScript: "code-2",
+          Expo: "zap",
+          "React / Web": "layout-dashboard",
+          "Node.js": "server",
+          "Express.js": "server",
+          "SQL / MySQL": "database",
+          Python: "terminal",
+          "Git / GitHub": "git-branch",
+          Linux: "terminal",
+          "Socket.IO": "wifi",
+          "Pack Office": "file-text",
+          "Montage vidéo": "video",
+          "Maintenance IT": "wrench",
+          default: "cpu",
+        };
+        document.getElementById("skills-container").innerHTML = cats
+          .map((cat) => {
+            const items = D.skills.filter((s) => s.cat === cat);
+            return `<div class="skill-cat">
+          <h3>${cat}</h3>
+          <div class="skill-chips">
+            ${items.map((s) => `<div class="skill-chip"><span data-lucide="${iconMap[s.name] || iconMap.default}" style="width:15px;height:15px;color:var(--teal)"></span>${s.name}</div>`).join("")}
+          </div>
+        </div>`;
+          })
+          .join("");
+
+        // experience
+        document.getElementById("experience-list").innerHTML = D.experience
+          .map(
+            (e) => `
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-period">${e.period}</div>
+              <div class="tl-title">${e.title}</div>
+              <div class="tl-company">${e.company} <span class="tl-type">${e.type}</span></div>
+              <div class="tl-tags">${e.tags.map((t) => `<span class="tl-tag">${t}</span>`).join("")}</div>
+            </div>`,
+          )
+          .join("");
+
+        // projects
+        document.getElementById("projects-grid").innerHTML = D.projects
+          .map(
+            (pj) => `
+                <div class="proj-card">
+                    <div class="proj-top">
+                      <div class="proj-icon"><span data-lucide="${pj.icon}" style="width:22px;height:22px;color:var(--teal)"></span></div>
+                      <div class="proj-links-top">
+                        ${pj.github ? `<a href="${pj.github}" target="_blank" class="proj-link-btn" title="GitHub"><span data-lucide="github" style="width:15px;height:15px"></span></a>` : ""}
+                        ${pj.live ? `<a href="${pj.live}" target="_blank" class="proj-link-btn" title="Voir le site"><span data-lucide="external-link" style="width:15px;height:15px"></span></a>` : ""}
+                      </div>
+                    </div>
+                    <div class="proj-title">${pj.title}</div>
+                    <div class="proj-desc">${pj.desc}</div>
+                    <div class="proj-stack">${pj.stack.map((t) => `<span class="stack-tag">${t}</span>`).join("")}</div>
+            </div>`,
+          )
+          .join("");
+
+        // languages
+        const langs = [
+          { name: "Français", level: "C1 — Courant", pct: 90, flag: "🇫🇷" },
+          { name: "Anglais", level: "B1 — Intermédiaire", pct: 50, flag: "🇬🇧" },
+          { name: "Bambara", level: "A1 — Notions", pct: 25, flag: "🇲🇱" },
+        ];
+        document.getElementById("lang-grid").innerHTML = langs
+          .map(
+            (l) => `
+    <div class="lang-card">
+      <div class="lang-flag">${l.flag}</div>
+      <div class="lang-name">${l.name}</div>
+      <div class="lang-level">${l.level}</div>
+      <div class="lang-bar-bg"><div class="lang-bar-fill" style="width:${l.pct}%"></div></div>
+    </div>`,
+          )
+          .join("");
+
+        // contact chips
+        const chips = [];
+        if (p.email)
+          chips.push({
+            icon: "mail",
+            label: p.email,
+            href: "mailto:" + p.email,
+          });
+        if (p.phone)
+          chips.push({
+            icon: "phone",
+            label: p.phone,
+            href: "tel:" + p.phone.replace(/\s/g, ""),
+          });
+        if (p.linkedin)
+          chips.push({ icon: "user", label: "LinkedIn", href: p.linkedin });
+        if (p.github)
+          chips.push({ icon: "git-branch", label: "GitHub", href: p.github });
+        document.getElementById("contact-chips").innerHTML = chips
+          .map(
+            (c) =>
+              `<a href="${c.href}" target="_blank" class="contact-chip"><span data-lucide="${c.icon}" style="width:15px;height:15px"></span>${c.label}</a>`,
+          )
+          .join("");
+
+        lucide.createIcons();
+      }
+
+      // ─── ADMIN ──────────────────────────────────────────────────
+      function openLogin() {
+        document.getElementById("login-modal").classList.add("active");
+        setTimeout(() => document.getElementById("adm-pw").focus(), 100);
+      }
+      function closeLogin() {
+        document.getElementById("login-modal").classList.remove("active");
+        document.getElementById("adm-pw").value = "";
+        document.getElementById("login-err").style.display = "none";
+      }
+      function doLogin() {
+        if (document.getElementById("adm-pw").value === PASS) {
+          closeLogin();
+          openAdmin();
+        } else document.getElementById("login-err").style.display = "block";
+      }
+      function openAdmin() {
+        document.getElementById("admin-overlay").classList.add("active");
+        document.body.style.overflow = "hidden";
+        fillAdminForms();
+      }
+      function closeAdmin() {
+        document.getElementById("admin-overlay").classList.remove("active");
+        document.body.style.overflow = "";
+      }
+      function switchTab(id, btn) {
+        document
+          .querySelectorAll(".adm-panel")
+          .forEach((p) => p.classList.remove("active"));
+        document
+          .querySelectorAll(".adm-tab")
+          .forEach((t) => t.classList.remove("active"));
+        document.getElementById(id).classList.add("active");
+        btn.classList.add("active");
+        lucide.createIcons();
+      }
+
+      function fillAdminForms() {
+        const p = D.profile;
+        document.getElementById("p-name").value = p.name;
+        document.getElementById("p-title").value = p.title;
+        document.getElementById("p-bio").value = p.bio;
+        document.getElementById("p-email").value = p.email;
+        document.getElementById("p-phone").value = p.phone;
+        document.getElementById("p-linkedin").value = p.linkedin;
+        document.getElementById("p-github").value = p.github;
+        document.getElementById("p-location").value = p.location;
+        document.getElementById("p-portfolio").value = p.portfolio || "";
+        document.getElementById("cv-filename-inp").value = p.cvFile || "";
+        document.getElementById("logo-text").value = p.logoText || "MT.dev";
+
+        // photo preview
+        if (p.photo) {
+          document.getElementById("photo-preview-img").src = p.photo;
+          document.getElementById("photo-preview-img").style.display = "block";
+          document.getElementById("photo-preview-icon").style.display = "none";
+        }
+        if (p.logo) {
+          document.getElementById("logo-preview-img").src = p.logo;
+          document.getElementById("logo-preview-img").style.display = "block";
+          document.getElementById("logo-preview-icon").style.display = "none";
+        }
+
+        renderAdmSkills();
+        renderAdmProjects();
+        renderAdmExp();
+        lucide.createIcons();
+      }
+
+      // profile
+      function saveProfile() {
+        D.profile = {
+          ...D.profile,
+          name: document.getElementById("p-name").value,
+          title: document.getElementById("p-title").value,
+          bio: document.getElementById("p-bio").value,
+          email: document.getElementById("p-email").value,
+          phone: document.getElementById("p-phone").value,
+          linkedin: document.getElementById("p-linkedin").value,
+          github: document.getElementById("p-github").value,
+          location: document.getElementById("p-location").value,
+          portfolio: document.getElementById("p-portfolio").value,
+        };
+        persist(D);
+        render();
+        toast("Profil mis à jour");
+      }
+
+      // photo
+      function handlePhoto(e) {
+        const f = e.target.files[0];
+        if (!f || f.size > 2e6) {
+          toast("Fichier trop lourd (max 2MB)");
+          return;
+        }
+        const r = new FileReader();
+        r.onload = (ev) => {
+          tempPhoto = ev.target.result;
+          document.getElementById("photo-preview-img").src = tempPhoto;
+          document.getElementById("photo-preview-img").style.display = "block";
+          document.getElementById("photo-preview-icon").style.display = "none";
+        };
+        r.readAsDataURL(f);
+      }
+      function savePhoto() {
+        if (!tempPhoto && !D.profile.photo) {
+          toast("Sélectionnez une photo d'abord");
+          return;
+        }
+        if (tempPhoto) D.profile.photo = tempPhoto;
+        persist(D);
+        render();
+        toast("Photo enregistrée");
+      }
+      function removePhoto() {
+        D.profile.photo = "";
+        tempPhoto = "";
+        persist(D);
+        render();
+        document.getElementById("photo-preview-img").style.display = "none";
+        document.getElementById("photo-preview-icon").style.display = "block";
+        toast("Photo supprimée");
+      }
+
+      // logo
+      function handleLogo(e) {
+        const f = e.target.files[0];
+        if (!f) return;
+        const r = new FileReader();
+        r.onload = (ev) => {
+          tempLogo = ev.target.result;
+          document.getElementById("logo-preview-img").src = tempLogo;
+          document.getElementById("logo-preview-img").style.display = "block";
+          document.getElementById("logo-preview-icon").style.display = "none";
+        };
+        r.readAsDataURL(f);
+      }
+      function saveLogo() {
+        if (tempLogo) D.profile.logo = tempLogo;
+        D.profile.logoText =
+          document.getElementById("logo-text").value || "MT.dev";
+        persist(D);
+        render();
+        toast("Logo enregistré");
+      }
+      function removeLogo() {
+        D.profile.logo = "";
+        tempLogo = "";
+        persist(D);
+        render();
+        document.getElementById("logo-preview-img").style.display = "none";
+        document.getElementById("logo-preview-icon").style.display = "block";
+        toast("Logo supprimé");
+      }
+
+      // skills
+      function renderAdmSkills() {
+        document.getElementById("adm-skill-list").innerHTML = D.skills
+          .map(
+            (s, i) =>
+              `<div class="skill-adm-tag">${s.name} <span style="font-size:.65rem;color:var(--muted)">${s.cat}</span> <button onclick="delSkill(${i})">×</button></div>`,
+          )
+          .join("");
+        lucide.createIcons();
+      }
+      function addSkill() {
+        const n = document.getElementById("ns-name").value.trim();
+        const c = document.getElementById("ns-cat").value;
+        if (!n) return;
+        D.skills.push({ name: n, cat: c });
+        persist(D);
+        render();
+        renderAdmSkills();
+        document.getElementById("ns-name").value = "";
+        toast("Compétence ajoutée");
+      }
+      function delSkill(i) {
+        D.skills.splice(i, 1);
+        persist(D);
+        render();
+        renderAdmSkills();
+        toast("Supprimée");
+      }
+
+      // projects
+      function renderAdmProjects() {
+        document.getElementById("adm-proj-list").innerHTML = D.projects.length
+          ? D.projects
+              .map(
+                (pj) =>
+                  `<div class="adm-list-item"><div class="adm-item-info"><h4>${pj.title}</h4><p>${pj.stack.join(" · ")}</p></div><div class="adm-item-actions"><button class="btn-sm bs-e" onclick="editProj(${pj.id})"><span data-lucide="pencil" style="width:12px;height:12px"></span> Modifier</button><button class="btn-sm bs-d" onclick="delProj(${pj.id})"><span data-lucide="trash-2" style="width:12px;height:12px"></span></button></div></div>`,
+              )
+              .join("")
+          : '<p style="color:var(--muted);font-size:.83rem">Aucun projet.</p>';
+        lucide.createIcons();
+      }
+      function editProj(id) {
+        const pj = D.projects.find((p) => p.id === id);
+        if (!pj) return;
+        editProjId = id;
+        document.getElementById("proj-form-title").innerHTML =
+          '<span data-lucide="pencil" style="width:16px;height:16px"></span> Modifier le projet';
+        document.getElementById("pj-title").value = pj.title;
+        document.getElementById("pj-icon-type").value = pj.icon;
+        document.getElementById("pj-desc").value = pj.desc;
+        document.getElementById("pj-github").value = pj.github;
+        document.getElementById("pj-live").value = pj.live;
+        document.getElementById("pj-stack").value = pj.stack.join(", ");
+        document
+          .getElementById("proj-form-card")
+          .scrollIntoView({ behavior: "smooth" });
+        lucide.createIcons();
+      }
+      function cancelProjEdit() {
+        editProjId = null;
+        document.getElementById("proj-form-title").innerHTML =
+          '<span data-lucide="plus-circle" style="width:16px;height:16px"></span> Ajouter un projet';
+        ["pj-title", "pj-desc", "pj-github", "pj-live", "pj-stack"].forEach(
+          (id) => (document.getElementById(id).value = ""),
+        );
+      }
+      function saveProject() {
+        const pj = {
+          id: editProjId || Date.now(),
+          title: document.getElementById("pj-title").value.trim(),
+          icon: document.getElementById("pj-icon-type").value,
+          desc: document.getElementById("pj-desc").value.trim(),
+          github: document.getElementById("pj-github").value.trim(),
+          live: document.getElementById("pj-live").value.trim(),
+          stack: document
+            .getElementById("pj-stack")
+            .value.split(",")
+            .map((s) => s.trim())
+            .filter(Boolean),
+        };
+        if (!pj.title) return;
+        if (editProjId) {
+          const i = D.projects.findIndex((p) => p.id === editProjId);
+          D.projects[i] = pj;
+        } else D.projects.push(pj);
+        persist(D);
+        render();
+        renderAdmProjects();
+        cancelProjEdit();
+        toast(editProjId ? "Projet modifié" : "Projet ajouté");
+        editProjId = null;
+      }
+      function delProj(id) {
+        D.projects = D.projects.filter((p) => p.id !== id);
+        persist(D);
+        render();
+        renderAdmProjects();
+        toast("Projet supprimé");
+      }
+
+      // experience
+      function renderAdmExp() {
+        document.getElementById("adm-exp-list").innerHTML = D.experience.length
+          ? D.experience
+              .map(
+                (e) =>
+                  `<div class="adm-list-item"><div class="adm-item-info"><h4>${e.title}</h4><p>${e.company} · ${e.period}</p></div><div class="adm-item-actions"><button class="btn-sm bs-e" onclick="editExp(${e.id})"><span data-lucide="pencil" style="width:12px;height:12px"></span></button><button class="btn-sm bs-d" onclick="delExp(${e.id})"><span data-lucide="trash-2" style="width:12px;height:12px"></span></button></div></div>`,
+              )
+              .join("")
+          : '<p style="color:var(--muted);font-size:.83rem">Aucune expérience.</p>';
+        lucide.createIcons();
+      }
+      function editExp(id) {
+        const e = D.experience.find((x) => x.id === id);
+        if (!e) return;
+        editExpId = id;
+        document.getElementById("exp-form-title").innerHTML =
+          '<span data-lucide="pencil" style="width:16px;height:16px"></span> Modifier';
+        document.getElementById("ex-title").value = e.title;
+        document.getElementById("ex-company").value = e.company;
+        document.getElementById("ex-period").value = e.period;
+        document.getElementById("ex-type").value = e.type;
+        document.getElementById("ex-tags").value = e.tags.join(", ");
+        lucide.createIcons();
+      }
+      function cancelExpEdit() {
+        editExpId = null;
+        document.getElementById("exp-form-title").innerHTML =
+          '<span data-lucide="plus-circle" style="width:16px;height:16px"></span> Ajouter une expérience';
+        ["ex-title", "ex-company", "ex-period", "ex-tags"].forEach(
+          (id) => (document.getElementById(id).value = ""),
+        );
+      }
+      function saveExp() {
+        const e = {
+          id: editExpId || Date.now(),
+          title: document.getElementById("ex-title").value.trim(),
+          company: document.getElementById("ex-company").value.trim(),
+          period: document.getElementById("ex-period").value.trim(),
+          type: document.getElementById("ex-type").value,
+          tags: document
+            .getElementById("ex-tags")
+            .value.split(",")
+            .map((s) => s.trim())
+            .filter(Boolean),
+        };
+        if (!e.title) return;
+        if (editExpId) {
+          const i = D.experience.findIndex((x) => x.id === editExpId);
+          D.experience[i] = e;
+        } else D.experience.push(e);
+        persist(D);
+        render();
+        renderAdmExp();
+        cancelExpEdit();
+        toast(editExpId ? "Expérience modifiée" : "Expérience ajoutée");
+        editExpId = null;
+      }
+      function delExp(id) {
+        D.experience = D.experience.filter((e) => e.id !== id);
+        persist(D);
+        render();
+        renderAdmExp();
+        toast("Supprimée");
+      }
+
+      // cv link
+      function saveCVLink() {
+        const file = document.getElementById("cv-filename-inp").value.trim();
+        const url = document.getElementById("cv-url-inp").value.trim();
+        D.profile.cvFile = url || file || "CV_Moubarak_Tchedre_v3.docx";
+        persist(D);
+        render();
+        toast("Lien CV mis à jour");
+      }
+
+      // nav mobile
+      function toggleMenu() {
+        document.getElementById("mobile-menu").classList.toggle("open");
+      }
+      function closeMenu() {
+        document.getElementById("mobile-menu").classList.remove("open");
+      }
+
+      // toast
+      function toast(msg) {
+        document.getElementById("toast-msg").textContent = msg;
+        const t = document.getElementById("toast");
+        t.classList.add("show");
+        setTimeout(() => t.classList.remove("show"), 2800);
+      }
+
+      // ─── INIT ────────────────────────────────────────────────────
+      render();
+    </script>
+  </body>
+</html>
