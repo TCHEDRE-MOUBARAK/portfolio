@@ -85,6 +85,7 @@
             display: flex;
             align-items: center;
             gap: 8px;
+            display: none !important;
         }
         #admin-bar span {
             font-size: 0.72rem;
