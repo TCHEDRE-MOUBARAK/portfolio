@@ -19,7 +19,7 @@
     <!-- ADMIN BAR -->
     <div hidden id="admin-bar">
       <span>Admin</span>
-      <button  onclick="openLogin()">
+      <button onclick="openLogin()">
         <span data-lucide="settings" style="width: 13px; height: 13px"></span>
         Gérer
       </button>
@@ -851,6 +851,7 @@
           { name: "Linux", cat: "Outils & DevOps" },
           { name: "Socket.IO", cat: "Outils & DevOps" },
           { name: "Pack Office", cat: "Autres" },
+          { name: "Spring Boot", cat: "Autres" },
           { name: "Montage vidéo", cat: "Autres" },
           { name: "Maintenance IT", cat: "Autres" },
         ],
@@ -1260,7 +1261,7 @@
       function saveLogo() {
         if (tempLogo) D.profile.logo = tempLogo;
         D.profile.logoText =
-          document.getElementById("logo-text").value || "MT.dev";
+          document.getElementById("logo-text").value || "MK.dev";
         persist(D);
         render();
         toast("Logo enregistré");
